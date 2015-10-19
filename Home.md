@@ -14,5 +14,5 @@
    6.4 某个手机型号top3优势、top3劣势分析  
 
 #零层架构
-![](https://github.com/ZhangRuige/easyDataInsightV1.0/doc/零层架构.jpg)
+![](https://github.com/ZhangRuige/easyDataInsightV1.0/blob/master/doc/零层架构.jpg)
    
