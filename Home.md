@@ -12,4 +12,7 @@
    6.2 某个手机型号基本信息、参考价格   
    6.3 相关手机展示、对比分析  
    6.4 某个手机型号top3优势、top3劣势分析  
+
+#零层架构
+![](https://github.com/ZhangRuige/easyDataInsightV1.0/doc/零层架构.jpg)
    
