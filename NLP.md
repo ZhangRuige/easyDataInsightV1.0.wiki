@@ -100,3 +100,13 @@
 图4：
 
 ![图4](https://github.com/ZhangRuige/easyDataInsightV1.0/blob/master/NLP/code/edi_nlp_common/images/figure04.png?raw=true)
+
+## 新词发现效果1.0
+
+对测试数据集（1000余条评论，700余个观点）使用CRF模型+w2v过滤的方法，发现新词结果如下：
+* 相似度阈值取0.5时
+
+结果：色彩/声音/外形/颜色/铃声/照片/相机/电量/开机/
+* 相似度阈值取0.6时
+
+结果：声音/外形/铃声/相机/
