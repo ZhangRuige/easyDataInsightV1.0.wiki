@@ -20,3 +20,4 @@
 	5、DbUpdate
 		更新了crawldb数据库：新增Urls，更新现有urls的状态，为下一轮抓取做准备。
 ## 逻辑图
+![](https://github.com/ZhangRuige/easyDataInsightV1.0/blob/master/NLP/code/edi_nlp_common/images/%E7%88%AC%E8%99%AB%E9%80%BB%E8%BE%91%E7%BB%93%E6%9E%84%E5%9B%BE.jpg)
